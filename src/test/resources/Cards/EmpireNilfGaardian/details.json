@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Impera Brigade Guard",
+    "power": 3,
+    "number": 4,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Stefan Skellen",
+    "power": 9,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "description": "-"
+  },
+  {
+    "name": "Young Emissary",
+    "power": 5,
+    "number": 2,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Cahir Mawr Dyffryn aep Ceallach",
+    "power": 6,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Puttkammer",
+    "power": 3,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Black Infantry Archer",
+    "power": 10,
+    "number": 2,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Tibor Eggebracht",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Renuald aep Matsen",
+    "power": 5,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Fringilla Vigo",
+    "power": 6,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Rotten Mangonel",
+    "power": 3,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Zerrikanian Fire Scorpion",
+    "power": 5,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Siege Engineer",
+    "power": 6,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Morvran Voorhis",
+    "power": 10,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Cynthia",
+    "power": 4,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Etolian Auxiliary Archers",
+    "power": 1,
+    "number": 2,
+    "position": "Ranged Unit",
+    "ability": "Medic",
+    "description": "-"
+  },
+  {
+    "name": "Menno Coehoorn",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero and Medic",
+    "description": "-"
+  },
+  {
+    "name": "Morteisen",
+    "power": 3,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Nausicaa Cavalry Rider",
+    "power": 2,
+    "number": 3,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Siege Technician",
+    "power": 0,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Medic",
+    "description": "-"
+  },
+  {
+    "name": "Sweers",
+    "power": 2,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Vanhemar",
+    "power": 4,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Vattier de Rideaux",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "description": "-"
+  },
+  {
+    "name": "Vreemde",
+    "power": 2,
+    "number": -1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  }
+]

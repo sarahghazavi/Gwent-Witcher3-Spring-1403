@@ -1,0 +1,34 @@
+{
+    "Realms Northern": [
+        "The Siegemaster",
+        "The Steel-Forged",
+        "King of Temeria",
+        "Lord Commander of the North",
+        "Son of Medell"
+    ],
+    "Empire Nilfgaardian": [
+        "The White Flame",
+        "His Imperial Majesty",
+        "Emperor of Nilfgaard",
+        "The Relentless",
+        "Invader of the North"
+    ],
+    "Monsters": [
+        "Bringer of Death",
+        "King of the wild Hunt",
+        "Destroyer of Worlds",
+        "Commander of the Red Riders",
+        "The Treacherous"
+    ],
+    "Scoia'tael": [
+        "Queen of Dol Blathanna",
+        "The Beautiful",
+        "Daisy of the Valley",
+        "Pureblood Elf",
+        "Hope of the Aen Seidhe"
+    ],
+    "Skellige": [
+        "Crach an Craite",
+        "King Bran"
+    ]
+}

@@ -1,0 +1,76 @@
+pardis vs sara - public
+IGNORE pardis remove hand Impenetrable Fog pardis 100
+IGNORE pardis add deck Impenetrable Fog pardis 100
+IGNORE pardis remove deck Vampire: Garkain pardis 69
+IGNORE pardis add hand Vampire: Garkain pardis 69
+IGNORE pardis remove hand Vampire: Fleder pardis 80
+IGNORE pardis add deck Vampire: Fleder pardis 80
+IGNORE pardis remove deck Vampire: Bruxa pardis 70
+IGNORE pardis add hand Vampire: Bruxa pardis 70
+IGNORE sara remove hand Decoy sara 125
+IGNORE sara add deck Decoy sara 125
+IGNORE sara remove deck Dol Blathanna Archer sara 101
+IGNORE sara add hand Dol Blathanna Archer sara 101
+IGNORE sara remove hand Mahakaman Defender sara 118
+IGNORE sara add deck Mahakaman Defender sara 118
+IGNORE sara remove deck Yaevinn sara 102
+IGNORE sara add hand Yaevinn sara 102
+remove hand Vampire: Katakan pardis 74
+remove deck Vampire: Fleder pardis 80
+add board Vampire: Fleder pardis 80 0
+remove hand Vampire: Bruxa pardis 70
+add board Vampire: Bruxa pardis 70 0
+remove hand Vampire: Garkain pardis 69
+add board Vampire: Garkain pardis 69 0
+remove hand Vampire: Ekimmara pardis 68
+add board Vampire: Ekimmara pardis 68 0
+add board Vampire: Katakan pardis 74 0
+set score pardis 21 0 0 sara 0 0 0
+change turn
+remove hand Toruviel sara 108
+add board Toruviel sara 108 1
+set score sara 0 2 0 pardis 21 0 0
+change turn
+remove hand Impenetrable Fog pardis 99
+add board Impenetrable Fog pardis 99 6
+set score pardis 21 0 0 sara 0 1 0
+change turn
+pass sara
+set score sara 0 1 0 pardis 21 0 0
+change turn
+set score pardis 21 0 0 sara 0 1 0
+lose life sara
+end round 1
+remove board Toruviel sara 108
+add discard Toruviel sara 108
+remove board Vampire: Fleder pardis 80
+add discard Vampire: Fleder pardis 80
+remove board Vampire: Bruxa pardis 70
+add discard Vampire: Bruxa pardis 70
+remove board Vampire: Garkain pardis 69
+add discard Vampire: Garkain pardis 69
+remove board Vampire: Ekimmara pardis 68
+add discard Vampire: Ekimmara pardis 68
+remove board Impenetrable Fog pardis 99
+add discard Impenetrable Fog pardis 99
+clear weather
+set score pardis 5 0 0 sara 0 0 0
+remove hand Mahakaman Defender sara 119
+add board Mahakaman Defender sara 119 0
+set score sara 5 0 0 pardis 5 0 0
+change turn
+remove hand Arachas pardis 83
+remove deck Arachas pardis 82
+add board Arachas pardis 82 0
+remove deck Arachas pardis 81
+add board Arachas pardis 81 0
+add board Arachas pardis 83 0
+set score pardis 17 0 0 sara 5 0 0
+change turn
+pass sara
+set score sara 5 0 0 pardis 17 0 0
+change turn
+set score pardis 17 0 0 sara 5 0 0
+lose life sara
+end round 2
+end game pardis sara

@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Elven Skirmisher",
+    "power": 2,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "Muster",
+    "description": "-"
+  },
+  {
+    "name": "Yaevinn",
+    "power": 6,
+    "number": 1,
+    "position": "Agile Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Ciaran aep",
+    "power": 3,
+    "number": 1,
+    "position": "Agile Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Dennis Cranmer",
+    "power": 6,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Dol Blathanna Scout",
+    "power": 6,
+    "number": 3,
+    "position": "Agile Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Dol Blathanna Archer",
+    "power": 4,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Dwarven Skirmisher",
+    "power": 3,
+    "number": 3,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "description": "-"
+  },
+  {
+    "name": "Havekar Healer",
+    "power": 0,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "Medic",
+    "description": "-"
+  },
+  {
+    "name": "Havekar Smuggler",
+    "power": 5,
+    "number": 3,
+    "position": "Close Combat",
+    "ability": "Muster",
+    "description": "-"
+  },
+  {
+    "name": "Ida Emean aep",
+    "power": 6,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Riordain",
+    "power": 1,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Toruviel",
+    "power": 2,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Vrihedd Brigade Recruit",
+    "power": 4,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Vrihedd Brigade Veteran",
+    "power": 5,
+    "number": 2,
+    "position": "Agile Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Milva",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Morale Boost",
+    "description": "-"
+  },
+  {
+    "name": "Seasenthessis",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Schirru",
+    "power": 8,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Scorch",
+    "description": "Kills the opponent's card(s) with most power in enemy's Siege combat row if the sum of powers of none-hero cards in this row is 10 or more"
+  },
+  {
+    "name": "Eithne",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Isengrim Faoiltiarna",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Morale Boost - Hero",
+    "description": "-"
+  }
+]

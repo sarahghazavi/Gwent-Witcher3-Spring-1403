@@ -1,0 +1,178 @@
+[
+  {
+    "name": "Mardroeme",
+    "power": -1,
+    "number": 3,
+    "position": "Commander's Horn",
+    "ability": "Mardroeme",
+    "description": "This Spell card has Mardroeme Ability and can be placed in the commander's Horn spot. It affects the row that it was placed in."
+  },
+  {
+    "name": "Berserker",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Berserker",
+    "description": "Transforms into Vidkaarl when Mardroeme is used. Vidkaarl has Morale Boost effect."
+  },
+  {
+    "name": "Vidkaarl",
+    "power": 14,
+    "number": 0,
+    "position": "close Combat Unit",
+    "ability": "Moral Boost",
+    "description": "It can only be played when a Berserker transforms into it."
+  },
+  {
+    "name": "Svanrige",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Udalryk",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Donar an Hindar",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Clan An Craite",
+    "power": 6,
+    "number": 3,
+    "position": "Close Combat Unit",
+    "ability": "Tight bond",
+    "description": "-"
+  },
+  {
+    "name": "Madman Lugos",
+    "power": 6,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Cerys",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero and Muster",
+    "description": "Its Muster effect will summon Shield Maiden cards and other musters."
+  },
+  {
+    "name": "Kambi",
+    "power": 11,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero - transformers",
+    "description": "Turns into a card with a power of 8 after one round"
+  },
+  {
+    "name": "Birna Bran",
+    "power": 2,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Medic",
+    "description": "-"
+  },
+  {
+    "name": "Clan Drummond Shieldmaiden",
+    "power": 4,
+    "number": 3,
+    "position": "Close Combat Unit",
+    "ability": "Tight bond",
+    "description": "Can be Mustered by Cerys."
+  },
+  {
+    "name": "Clan Dimun Pirate",
+    "power": 6,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Scorch",
+    "description": "Kills opponent card(s) with most power (does not matter in which row in this card)"
+  },
+  {
+    "name": "Clan Brokvar Archer",
+    "power": 6,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Ermion",
+    "power": 8,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero and Mardroeme",
+    "description": "-"
+  },
+  {
+    "name": "Hjalmar",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Young Berserker",
+    "power": 2,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "Berserker",
+    "description": "Transforms into Young Vidkaarl when Mardroeme is used. Young Vidkaarl has Tight Bond effect."
+  },
+  {
+    "name": "Young Vidkaarl",
+    "power": 8,
+    "number": -,
+    "position": "Ranged Unit",
+    "ability": "Tight Bond",
+    "description": "It can only be played when a Young Berserker transforms into it."
+  },
+  {
+    "name": "Light Longship",
+    "power": 4,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "Muster",
+    "description": "-"
+  },
+  {
+    "name": "War Longship",
+    "power": 6,
+    "number": 3,
+    "position": "Siege Unit",
+    "ability": "Tight bond",
+    "description": "-"
+  },
+  {
+    "name": "Draig Bon-Dhu",
+    "power": 2,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Commander's Horn",
+    "description": "-"
+  },
+  {
+    "name": "Olaf",
+    "power": 12,
+    "number": 1,
+    "position": "Agile unit",
+    "ability": "Moral Boost",
+    "description": "-"
+  }
+]

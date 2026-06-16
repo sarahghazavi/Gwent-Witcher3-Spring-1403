@@ -1,0 +1,1266 @@
+{
+  "Stefan Skellen": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 9,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Heavy Zerrikanian Fire Scorpion": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Puttkammer": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 3,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Morvran Voorhis": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Rainfarn": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Sweers": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vreemde": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Cynthia": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Zerrikanian Fire Scorpion": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 5,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Siege Technician": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 0,
+    "position": "Siege Unit",
+    "ability": "Medic",
+    "is hero": false
+  },
+  "Nausicaa Cavalry Rider": {
+    "number": 3,
+    "faction": "Empire Nilfgaardian",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Vattier de Rideaux": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Shilard Fitz-Oesterlen": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 7,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Albrich": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Letho of Gulet": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Black Infantry Archer": {
+    "number": 2,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Etolian Auxiliary Archers": {
+    "number": 2,
+    "faction": "Empire Nilfgaardian",
+    "power": 1,
+    "position": "Ranged Unit",
+    "ability": "Medic",
+    "is hero": false
+  },
+  "Vanhemar": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Morteisen": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 3,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Assire var Anahid": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Cahir Mawr Dyffryn aep Ceallach": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Impera Brigade Guard": {
+    "number": 4,
+    "faction": "Empire Nilfgaardian",
+    "power": 3,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Young Emissary": {
+    "number": 2,
+    "faction": "Empire Nilfgaardian",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Fringilla Vigo": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Rotten Mangonel": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 3,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Menno Coehoorn": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Medic",
+    "is hero": true
+  },
+  "Tibor Eggebracht": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Siege Engineer": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Renuald aep Matsen": {
+    "number": 1,
+    "faction": "Empire Nilfgaardian",
+    "power": 5,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Arachas Behemoth": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Fiend": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vampire: Fleder": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Botchling": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Frightener": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Forktail": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Foglet": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Arachas": {
+    "number": 3,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Gargoyle": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Griffin": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Crone: Weavess": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Celaeno Harpy": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Kayran": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 8,
+    "position": "Agile Unit",
+    "ability": "Moral Boost",
+    "is hero": true
+  },
+  "Endrega": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Werewolf": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Toad": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 7,
+    "position": "Ranged Unit",
+    "ability": "Scorch",
+    "is hero": false
+  },
+  "Crone: Whispess": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Cockatrice": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Grave Hag": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vampire: Katakan": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Fire Elemental": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Crone: Brewess": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Imlerith": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Harpy": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Wyvern": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vampire: Bruxa": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Vampire: Garkain": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Ice Giant": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vampire: Ekimmara": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Leshen": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Plague Maiden": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Earth Elemental": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Draug": {
+    "number": 1,
+    "faction": "Monsters",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Ghoul": {
+    "number": 3,
+    "faction": "Monsters",
+    "power": 1,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Nekker": {
+    "number": 3,
+    "faction": "Monsters",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Birna Bran": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Medic",
+    "is hero": false
+  },
+  "Clan Brokvar Archer": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Udalryk": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Clan Drummond Shieldmaiden": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Young Berserker": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Berserker",
+    "is hero": false
+  },
+  "Berserker": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Berserker",
+    "is hero": false
+  },
+  "Vidkaarl": {
+    "number": 2,
+    "faction": "Skellige",
+    "power": 14,
+    "position": "Close Combat Unit",
+    "ability": "Moral Boost",
+    "is hero": false
+  },
+  "Donar an Hindar": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Blueboy Lugos": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Kambi": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 11,
+    "position": "Close Combat Unit",
+    "ability": "Transformer",
+    "is hero": true
+  },
+  "Clan Tordarroch Armorsmith": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Ermion": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 8,
+    "position": "Ranged Unit",
+    "ability": "Mardroeme",
+    "is hero": true
+  },
+  "Young Vidkaarl": {
+    "number": 2,
+    "faction": "Skellige",
+    "power": 8,
+    "position": "Ranged Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Olaf": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 12,
+    "position": "Agile Unit",
+    "ability": "Moral Boost",
+    "is hero": false
+  },
+  "Clan An Craite": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Hjalmar": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Mardroeme",
+    "is hero": true
+  },
+  "Clan Dimun Pirate": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Scorch",
+    "is hero": false
+  },
+  "Mardroeme": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 0,
+    "position": "Commander's Horn",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Madman Lugos": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Draig Bon-Dhu": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 2,
+    "position": "Siege Unit",
+    "ability": "Commander's Horn",
+    "is hero": false
+  },
+  "Holger Blackhand": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Cerys": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": true
+  },
+  "Svanrige": {
+    "number": 1,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "War Longship": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Light Longship": {
+    "number": 3,
+    "faction": "Skellige",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "John Natalis": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Sile de Tansarville": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vernon Roche": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Sheldon Skaggs": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Yarpen Zigrin": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Siegfried of Denesle": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Sigismund Dijkstra": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Ballista": {
+    "number": 2,
+    "faction": "Realms Northern",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Philippa Eilhart": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Kaedweni Siege Expert": {
+    "number": 3,
+    "faction": "Realms Northern",
+    "power": 1,
+    "position": "Siege Unit",
+    "ability": "Moral Boost",
+    "is hero": false
+  },
+  "Keira Metz": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Dragon Hunter": {
+    "number": 3,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Ranged Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Dun Banner Medic": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Siege Unit",
+    "ability": "Medic",
+    "is hero": false
+  },
+  "Blue Stripes Commando": {
+    "number": 3,
+    "faction": "Realms Northern",
+    "power": 4,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Poor Fucking Infantry": {
+    "number": 4,
+    "faction": "Realms Northern",
+    "power": 1,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Siege Tower": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Prince Stennis": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Redanian Foot Soldier": {
+    "number": 2,
+    "faction": "Realms Northern",
+    "power": 1,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Trebuchet": {
+    "number": 2,
+    "faction": "Realms Northern",
+    "power": 6,
+    "position": "Siege Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Ves": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Esterad Thyssen": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Dethmold": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Sabrina Glevissing": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Catapult": {
+    "number": 2,
+    "faction": "Realms Northern",
+    "power": 8,
+    "position": "Siege Unit",
+    "ability": "Tight Bond",
+    "is hero": false
+  },
+  "Thaler": {
+    "number": 1,
+    "faction": "Realms Northern",
+    "power": 1,
+    "position": "Siege Unit",
+    "ability": "Spy",
+    "is hero": false
+  },
+  "Dol Blathanna Archer": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Yaevinn": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Eithne": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Dwarven Skirmisher": {
+    "number": 3,
+    "faction": "Scoia'tael",
+    "power": 3,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Schirru": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 8,
+    "position": "Siege Unit",
+    "ability": "Scorch",
+    "is hero": false
+  },
+  "Toruviel": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Havekar Healer": {
+    "number": 3,
+    "faction": "Scoia'tael",
+    "power": 0,
+    "position": "Ranged Unit",
+    "ability": "Medic",
+    "is hero": false
+  },
+  "Filavandrel": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Ida Emean aep": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Seasenthessis": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Ciaran aep": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 3,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Isengrim Faoiltiarna": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 10,
+    "position": "Close Combat Unit",
+    "ability": "Moral Boost",
+    "is hero": true
+  },
+  "Mahakaman Defender": {
+    "number": 5,
+    "faction": "Scoia'tael",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Dol Blathanna Scout": {
+    "number": 3,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Riordain": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 1,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Vrihedd Brigade Recruit": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Milva": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Moral Boost",
+    "is hero": false
+  },
+  "Vrihedd Brigade Veteran": {
+    "number": 2,
+    "faction": "Scoia'tael",
+    "power": 5,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Iorveth": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 10,
+    "position": "Ranged Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Dennis Cranmer": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Havekar Smuggler": {
+    "number": 3,
+    "faction": "Scoia'tael",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Elven Skirmisher": {
+    "number": 3,
+    "faction": "Scoia'tael",
+    "power": 2,
+    "position": "Ranged Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Barclay Els": {
+    "number": 1,
+    "faction": "Scoia'tael",
+    "power": 6,
+    "position": "Agile Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Biting Frost": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Weather",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Geralt of Rivia": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 15,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Decoy": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Default",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Scorch": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Default",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Commander's Horn": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Commander's Horn",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Emiel Regis": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Torrential Rain": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Weather",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Vesemir": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 6,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Cow": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Ranged Unit",
+    "ability": "Transformer",
+    "is hero": false
+  },
+  "Impenetrable Fog": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Weather",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Triss Merigold": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 7,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": true
+  },
+  "Mysterious Elf": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "is hero": true
+  },
+  "Gaunter O'Dimm": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 2,
+    "position": "Siege Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Clear Weather": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Weather",
+    "ability": "Special",
+    "is hero": false
+  },
+  "Zoltan Chivay": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 5,
+    "position": "Close Combat Unit",
+    "ability": "Simple",
+    "is hero": false
+  },
+  "Dandelion": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 2,
+    "position": "Close Combat Unit",
+    "ability": "Commander's Horn",
+    "is hero": false
+  },
+  "Yennefer of Vengerberg": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 7,
+    "position": "Ranged Unit",
+    "ability": "Medic",
+    "is hero": true
+  },
+  "Olgierd Von Everc": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 6,
+    "position": "Agile Unit",
+    "ability": "Moral Boost",
+    "is hero": false
+  },
+  "Gaunter O'DImm Darkness": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 4,
+    "position": "Ranged Unit",
+    "ability": "Muster",
+    "is hero": false
+  },
+  "Villentretenmerth": {
+    "number": 1,
+    "faction": "Neutral",
+    "power": 7,
+    "position": "Close Combat Unit",
+    "ability": "Scorch",
+    "is hero": false
+  },
+  "Skellige Storm": {
+    "number": 3,
+    "faction": "Neutral",
+    "power": 0,
+    "position": "Weather",
+    "ability": "Special",
+    "is hero": false
+  }
+}

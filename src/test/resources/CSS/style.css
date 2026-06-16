@@ -1,0 +1,92 @@
+.label {
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-font-size: 25;
+    -fx-text-fill: #c9a24f;
+}
+
+.button {
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-font-size: 22;
+    -fx-text-fill: #1f0e07;
+    -fx-border-color: #c9a24f;
+    -fx-background-color: #c9a24f;
+}
+
+.combo-box {
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-font-size: 22;
+    -fx-text-fill: #1f0e07;
+    -fx-prompt-text-fill: #1f0e07;
+    -fx-background-color: #cbb497;
+}
+
+.check-box {
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-font-size: 22;
+    -fx-text-fill: #c9a24f;
+}
+
+.table-view {
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-text-fill: #1f0e07;
+}
+
+.table-view .column-header .label {
+    -fx-font-size: 22;
+    -fx-background-color: #c9a24f;
+    -fx-text-fill: #1f0e07;
+    -fx-selection-bar: transparent;
+    -fx-selection-bar-non-focused: transparent;
+    -fx-pref-height: 40;
+}
+
+.table-view .table-row-cell {
+    -fx-font-size: 20;
+    -fx-background-color: #cbb497;
+    -fx-text-fill: #1f0e07;
+}
+
+.table-view .table-row-cell:filled:focused:selected,
+.table-view .table-row-cell:filled:selected {
+    -fx-background-color: #c09736;
+    -fx-border-color: #1f0e07;
+}
+
+.table-view .scroll-bar:horizontal .track {
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar:horizontal .increment-button,
+.table-view .scroll-bar:horizontal .decrement-button,
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-opacity: 0;
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.myVbox {
+    -fx-font-size: 20;
+}
+
+.sensitive {
+    -fx-text-fill: #b20404;
+    -fx-font-style: bold;
+    -fx-font-size: 30;
+}
+
+.list-view {
+    -fx-background-color: transparent;
+    -fx-font-family: "Gill Sans MT Condensed";
+    -fx-font-size: 22;
+    -fx-text-fill: #1f0e07;
+    -fx-border-color: #c9a24f;
+}
+
+.passButton {
+    -fx-background-color: transparent;
+    -fx-text-fill: #c9a24f;
+    -fx-font-weight: bold;
+    -fx-font-size: 15;
+    -fx-font-family: Gill Sans MT Condensed;
+    -fx-border-color: #c9a24f;
+}

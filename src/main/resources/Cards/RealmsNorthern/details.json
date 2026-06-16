@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Ballista",
+    "power": 6,
+    "number": 2,
+    "position": "Siege Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Catapult",
+    "power": 8,
+    "number": 2,
+    "position": "Siege Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Dragon Hunter",
+    "power": 5,
+    "number": 3,
+    "position": "Ranged Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Dun Banner Medic",
+    "power": 5,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Medic",
+    "description": "-"
+  },
+  {
+    "name": "Esterad Thyssen",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "John Natalis",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Kaedweni Siege Expert",
+    "power": 1,
+    "number": 3,
+    "position": "Siege Unit",
+    "ability": "Moral Boost",
+    "description": "-"
+  },
+  {
+    "name": "Philippa Eilhart",
+    "power": 10,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Poor Fucking Infantry",
+    "power": 1,
+    "number": 4,
+    "position": "Close Combat Unit",
+    "ability": "Tight Bond",
+    "description": "-"
+  },
+  {
+    "name": "Prince Stennis",
+    "power": 5,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "description": "-"
+  },
+  {
+    "name": "Redanian Foot Soldier",
+    "power": 1,
+    "number": 2,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Sabrina Glevissig",
+    "power": 4,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Siege Tower",
+    "power": 6,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Siegfried of Denesle",
+    "power": 5,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Sigismund Dijkstra",
+    "power": 4,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Spy",
+    "description": "-"
+  },
+  {
+    "name": "Sile de Tansarville",
+    "power": 5,
+    "number": 1,
+    "position": "Ranged Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Thaler",
+    "power": 1,
+    "number": 1,
+    "position": "Siege Unit",
+    "ability": "Spy",
+    "description": "-"
+  },
+  {
+    "name": "Vernon Roche",
+    "power": 10,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "Hero",
+    "description": "-"
+  },
+  {
+    "name": "Ves",
+    "power": 5,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  },
+  {
+    "name": "Yarpen Zigrin",
+    "power": 2,
+    "number": 1,
+    "position": "Close Combat Unit",
+    "ability": "-",
+    "description": "-"
+  }
+]

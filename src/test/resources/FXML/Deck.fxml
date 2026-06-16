@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<Pane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+      onMouseClicked="#resetFocus" prefHeight="630.0" prefWidth="1000.0" stylesheets="@../CSS/style.css"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.view.DeckView">
+
+    <Button fx:id="delete" layoutX="385.0" layoutY="540.0" mnemonicParsing="false" onMouseClicked="#deleteCards"
+            prefHeight="40.0" prefWidth="250.0" text="Remove Selected Cards"/>
+    <Button layoutX="830.0" layoutY="540.0" mnemonicParsing="false" onMouseClicked="#back" prefHeight="40.0"
+            prefWidth="100.0" text="Back"/>
+
+    <ScrollPane fx:id="scroll" layoutX="31.0" layoutY="20.0" prefHeight="480.0" prefWidth="936.5">
+        <HBox fx:id="HBox" maxWidth="920.0" prefHeight="1000.0">
+            <VBox prefHeight="1000.0" prefWidth="230.0" fx:id="VBox1">
+                <HBox prefHeight="120.0" prefWidth="230.0">
+                    <ImageView fx:id="card1" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label1" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check1" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card5" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label5" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check5" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card9" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label9" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check9" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card13" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label13" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check13" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card17" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label17" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check17" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card21" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label21" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check21" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card25" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label25" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check25" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card29" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label29" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check29" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card33" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label33" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check33" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card37" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label37" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check37" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card41" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label41" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check41" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card45" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label45" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check45" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+            </VBox>
+            <VBox prefHeight="1000.0" prefWidth="230.0" fx:id="VBox2">
+                <HBox prefHeight="120.0" prefWidth="230.0">
+                    <ImageView fx:id="card2" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label2" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check2" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card6" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label6" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check6" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card10" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label10" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check10" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card14" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label14" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check14" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card18" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label18" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check18" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card22" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label22" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check22" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card26" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label26" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check26" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card30" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label30" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check30" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card34" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label34" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check34" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card38" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label38" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check38" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card42" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label42" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check42" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+            </VBox>
+            <VBox prefHeight="1000.0" prefWidth="230.0" fx:id="VBox3">
+                <HBox prefHeight="120.0" prefWidth="230.0">
+                    <ImageView fx:id="card3" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label3" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check3" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card7" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label7" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check7" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card11" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label11" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check11" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card15" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label15" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check15" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card19" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label19" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check19" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card23" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label23" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check23" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card27" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label27" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check27" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card31" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label31" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check31" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card35" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label35" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check35" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card39" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label39" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check39" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card43" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label43" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check43" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+            </VBox>
+            <VBox prefHeight="1000.0" prefWidth="230.0" fx:id="VBox4">
+                <HBox prefHeight="120.0" prefWidth="230.0">
+                    <ImageView fx:id="card4" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label4" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check4" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card8" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label8" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check8" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card12" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label12" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check12" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card16" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label16" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check16" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card20" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label20" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check20" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card24" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label24" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check24" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card28" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label28" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check28" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+                    <ImageView fx:id="card32" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label32" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check32" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card36" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label36" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check36" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card40" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label40" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check40" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+                <HBox prefHeight="59.0" prefWidth="230.0">
+
+                    <ImageView fx:id="card44" fitHeight="120.0" fitWidth="80.0" pickOnBounds="true"
+                               preserveRatio="true"/>
+                    <Label fx:id="label44" prefHeight="120.0" prefWidth="177.0" styleClass="myVbox"/>
+                    <CheckBox fx:id="check44" mnemonicParsing="false" prefHeight="120.0" prefWidth="27.0"/>
+                </HBox>
+            </VBox>
+        </HBox>
+    </ScrollPane>
+
+    <Button layoutX="35.0" layoutY="520.0" mnemonicParsing="false" onMouseClicked="#saveDeck" prefHeight="43.0"
+            prefWidth="100.0" text="Save Deck"/>
+    <Button layoutX="150.0" layoutY="520.0" mnemonicParsing="false" onMouseClicked="#saveDeck" prefHeight="43.0"
+            prefWidth="166.0" text="Save Deck in Folder"/>
+    <Button layoutX="35.0" layoutY="570.0" mnemonicParsing="false" onMouseClicked="#loadDeck" prefHeight="43.0"
+            prefWidth="100.0" text="Load Deck"/>
+    <Button layoutX="150.0" layoutY="570.0" mnemonicParsing="false" onMouseClicked="#chooseDeck" prefHeight="43.0"
+            prefWidth="166.0" text="Choose Deck"/>
+
+</Pane>

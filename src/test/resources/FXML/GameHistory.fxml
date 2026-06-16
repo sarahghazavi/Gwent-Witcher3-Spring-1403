@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<Pane fx:id="pane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+      onMouseClicked="#resetFocus" prefHeight="630.0" prefWidth="1000.0" stylesheets="@../CSS/style.css"
+      xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="client.view.GameHistoryView">
+
+    <ComboBox fx:id="combo" layoutX="164.0" layoutY="95.0" prefHeight="50" prefWidth="293.0" promptText="Choose Game"/>
+
+    <Button layoutX="43.0" layoutY="533.0" mnemonicParsing="false" onMouseClicked="#back" prefHeight="43.0"
+            prefWidth="126.0" text="Back"/>
+    <VBox fx:id="vbox" layoutX="583.0" layoutY="120.0" prefHeight="390.0" prefWidth="360.0" visible="false">
+        <HBox prefHeight="70.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Date:"/>
+            <Label fx:id="date" prefHeight="70.0" prefWidth="240.0" text="Label"/>
+        </HBox>
+        <HBox prefHeight="70.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Winner:"/>
+            <Label fx:id="winner" prefHeight="70.0" prefWidth="240.0" text="Label"/>
+        </HBox>
+        <HBox prefHeight="50.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0"/>
+            <Label fx:id="tableUsername1" prefHeight="70.0" prefWidth="120.0" text="Player1"/>
+            <Label fx:id="tableUsername2" prefHeight="70.0" prefWidth="120.0" text="Player2"/>
+        </HBox>
+        <HBox prefHeight="50.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Round 1"/>
+            <Label fx:id="me1" prefHeight="70.0" prefWidth="120.0" text="score1-A"/>
+            <Label fx:id="enemy1" prefHeight="70.0" prefWidth="120.0" text="score2-A"/>
+        </HBox>
+        <HBox prefHeight="50.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Round 2"/>
+            <Label fx:id="me2" prefHeight="70.0" prefWidth="120.0" text="score1-B"/>
+            <Label fx:id="enemy2" prefHeight="70.0" prefWidth="120.0" text="score2-B"/>
+        </HBox>
+        <HBox prefHeight="50.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Round 3"/>
+            <Label fx:id="me3" prefHeight="70.0" prefWidth="120.0" text="score1-C"/>
+            <Label fx:id="enemy3" prefHeight="70.0" prefWidth="120.0" text="score2-C"/>
+        </HBox>
+        <HBox prefHeight="50.0" prefWidth="360.0">
+            <Label prefHeight="70.0" prefWidth="120.0" text="Total Scores"/>
+            <Label fx:id="meT" prefHeight="70.0" prefWidth="120.0" text="score1-T"/>
+            <Label fx:id="enemyT" prefHeight="70.0" prefWidth="120.0" text="score2-T"/>
+        </HBox>
+    </VBox>
+    <ImageView fx:id="picture1" fitHeight="200.0" fitWidth="200.0" layoutX="43.0" layoutY="200.0" pickOnBounds="true"
+               visible="false">
+        <Image url="@../Images/icons/profile.png"/>
+    </ImageView>
+    <ImageView fx:id="picture2" fitHeight="200.0" fitWidth="200.0" layoutX="310.0" layoutY="200.0" pickOnBounds="true"
+               visible="false">
+        <Image url="@../Images/icons/profile.png"/>
+    </ImageView>
+    <Label fx:id="vs" contentDisplay="CENTER" layoutX="266.0" layoutY="282.0" styleClass="sensitive" text="VS."
+           visible="false"/>
+    <Label fx:id="username1" alignment="CENTER" layoutX="43.0" layoutY="420.0" prefHeight="40.0" prefWidth="200.0"
+           text="username1" visible="false"/>
+    <Label fx:id="username2" alignment="CENTER" layoutX="310.0" layoutY="420.0" prefHeight="40.0" prefWidth="200.0"
+           text="username2" visible="false"/>
+    <Button fx:id="stream" layoutX="817.0" layoutY="533.0" mnemonicParsing="false" onMouseClicked="#goStream"
+            prefHeight="43.0" prefWidth="126.0" text="Watch Stream" visible="false"/>
+    <Button fx:id="video" layoutX="670.0" layoutY="533.0" mnemonicParsing="false" onMouseClicked="#goVideo"
+            prefHeight="43.0" prefWidth="126.0" text="Watch Video" visible="false"/>
+</Pane>
