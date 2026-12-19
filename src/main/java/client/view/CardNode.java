@@ -133,11 +133,11 @@ public class CardNode extends StackPane {
     }
 
     private void createFile(String emoji) {
-        Path path = Paths.get("src/main/resources/Players/" + player.getEnemy().getUsername() + "/cardEmoji.txt");
+        Path path = Paths.get(common.GamePaths.state("Players/") + player.getEnemy().getUsername() + "/cardEmoji.txt");
         try {
             Files.createFile(path);
             BufferedWriter writer = Files.newBufferedWriter(Paths.get(
-                    "src/main/resources/Players/" + player.getEnemy().getUsername() + "/cardEmoji.txt"));
+                    common.GamePaths.state("Players/") + player.getEnemy().getUsername() + "/cardEmoji.txt"));
             writer.write(emoji + " " + card.getId());
             writer.close();
         } catch (Exception e) {

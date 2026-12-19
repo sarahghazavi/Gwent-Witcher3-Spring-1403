@@ -3,3 +3,8 @@ target/
 *.iml
 *.class
 .DS_Store
+
+# Mutable local game state and mail configuration
+/data/
+.env
+*.log

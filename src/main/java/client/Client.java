@@ -223,7 +223,7 @@ public class Client {
     }
 
     public void checkRequest(Timeline timeline, Pane pane) {
-        Path path = Paths.get("src/main/resources/Players/" + sessionID + "/request.txt");
+        Path path = Paths.get(common.GamePaths.state("Players/") + sessionID + "/request.txt");
         if (Files.exists(path))
             Platform.runLater(() -> {
                 try {
@@ -250,7 +250,7 @@ public class Client {
         if (!alert.getResult().getButtonData().isCancelButton()) {
             opponentName = username;
             timeline.stop();
-            Files.createFile(Paths.get("src/main/resources/Players/" + username + "/acceptRequest.txt"));
+            Files.createFile(Paths.get(common.GamePaths.state("Players/") + username + "/acceptRequest.txt"));
             setNeutral(false);
             setFirstEnter(true);
             Rectangle overlay = new Rectangle(pane.getWidth(), pane.getHeight(), Color.BLACK);
@@ -285,12 +285,12 @@ public class Client {
             profileMenu.resetTimeLine();
             requestMenu.resetTimeLine();
             scoreTableMenu.resetTimeLine();
-            Files.createFile(Paths.get("src/main/resources/Players/" + username + "/denyRequest.txt"));
+            Files.createFile(Paths.get(common.GamePaths.state("Players/") + username + "/denyRequest.txt"));
         }
     }
 
     public boolean checkFinishGame() {
-        return Files.exists(Paths.get("src/main/resources/Players/" + player.getEnemy().getUsername() + "/startGame.txt"));
+        return Files.exists(Paths.get(common.GamePaths.state("Players/") + player.getEnemy().getUsername() + "/startGame.txt"));
     }
 
     public void saveDataAndClose() {

@@ -57,9 +57,9 @@ public class Connection extends Thread {
                         socket.getInetAddress().getHostAddress() + " port=" +
                         socket.getPort() + "\" lost!");
                 try {
-                    Files.deleteIfExists(Paths.get("src/main/resources/Players/"
+                    Files.deleteIfExists(Paths.get(common.GamePaths.state("Players/")
                             + player.getUsername() + "/startGame.txt"));
-                    Files.deleteIfExists(Paths.get("src/main/resources/Players/"
+                    Files.deleteIfExists(Paths.get(common.GamePaths.state("Players/")
                             + player.getUsername() + "/turn.txt"));
                 } catch (Exception exc) {
                     System.out.println("failed to remove redundant files");

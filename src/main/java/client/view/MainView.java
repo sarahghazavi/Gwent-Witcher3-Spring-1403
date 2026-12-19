@@ -154,7 +154,7 @@ public class MainView extends Application {
     }
 
     private void sendRequest(String opponent, Label label, Rectangle overlay) throws Exception {
-        Path path = Paths.get("src/main/resources/Players/" + opponent + "/request.txt");
+        Path path = Paths.get(common.GamePaths.state("Players/") + opponent + "/request.txt");
         Files.createFile(path);
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(path.toFile()))) {
             writer.write(client.getUsername() + " " + client.isPublic());
@@ -163,8 +163,8 @@ public class MainView extends Application {
     }
 
     private void waitForResponse(String opponent, Label label, Rectangle overlay) {
-        Path acceptPath = Paths.get("src/main/resources/Players/" + client.getUsername() + "/acceptRequest.txt");
-        Path denyPath = Paths.get("src/main/resources/Players/" + client.getUsername() + "/denyRequest.txt");
+        Path acceptPath = Paths.get(common.GamePaths.state("Players/") + client.getUsername() + "/acceptRequest.txt");
+        Path denyPath = Paths.get(common.GamePaths.state("Players/") + client.getUsername() + "/denyRequest.txt");
 
         Timeline timeline1 = new Timeline(new KeyFrame(Duration.seconds(10), event -> {
             try {
@@ -269,7 +269,7 @@ public class MainView extends Application {
     }
 
     private void startRandomGame(String opponent) {
-        Path path = Paths.get("src/main/resources/Players/" + opponent + "/request.txt");
+        Path path = Paths.get(common.GamePaths.state("Players/") + opponent + "/request.txt");
         try {
             Files.createFile(path);
             try (BufferedWriter writer = new BufferedWriter(new FileWriter(path.toFile()))) {
@@ -287,8 +287,8 @@ public class MainView extends Application {
         label.setStyle("-fx-font-size: 50; -fx-font-family: 'Gill Sans MT Condensed';-fx-text-fill: #c9a24f");
         pane.getChildren().add(overlay);
         pane.getChildren().add(label);
-        Path acceptPath = Paths.get("src/main/resources/Players/" + client.getUsername() + "/acceptRequest.txt");
-        Path denyPath = Paths.get("src/main/resources/Players/" + client.getUsername() + "/denyRequest.txt");
+        Path acceptPath = Paths.get(common.GamePaths.state("Players/") + client.getUsername() + "/acceptRequest.txt");
+        Path denyPath = Paths.get(common.GamePaths.state("Players/") + client.getUsername() + "/denyRequest.txt");
 
         Timeline timeline1 = new Timeline(new KeyFrame(Duration.seconds(10), event -> {
             try {

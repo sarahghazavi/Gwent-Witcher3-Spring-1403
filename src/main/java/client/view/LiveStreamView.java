@@ -136,7 +136,7 @@ public class LiveStreamView extends Application {
             gameID = Client.gameID;
 
         try (BufferedReader reader = new BufferedReader(new FileReader(
-                "src/main/resources/Games/" + gameID + ".txt"))) {
+                common.GamePaths.state("Games/") + gameID + ".txt"))) {
             Matcher matcher = GameOrders.PLAYERS.getMatcher(reader.readLine());
             matcher.find();
             playerDown = matcher.group("playerDown");
@@ -158,7 +158,7 @@ public class LiveStreamView extends Application {
 
         if (Client.gameID != -1) {
             try (BufferedReader reader = new BufferedReader(new FileReader(
-                    "src/main/resources/Games/" + gameID + ".txt"))) {
+                    common.GamePaths.state("Games/") + gameID + ".txt"))) {
                 String log;
                 while ((log = reader.readLine()) != null)
                     prevMoves += log + "\n";

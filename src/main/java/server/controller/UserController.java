@@ -11,6 +11,7 @@ import server.model.Player;
 import javax.mail.*;
 import javax.mail.internet.*;
 import java.util.Base64;
+import java.security.SecureRandom;
 import java.util.Properties;
 import java.util.Random;
 import java.io.*;
@@ -24,7 +25,7 @@ import java.util.concurrent.ThreadLocalRandom;
 public class UserController {
     // Gives a data about user from the json file
     public static String getUserField(String username, String field) {
-        String path = "src/test/resources/Players/" + username + "/details.json";
+        String path = common.GamePaths.state("Players/") + username + "/details.json";
         File file = new File(path);
 
         if (!file.exists()) {
@@ -57,7 +58,7 @@ public class UserController {
 
     // Sets a data about user in json file
     public static void setField(String username, String field, String value) {
-        String path = "src/test/resources/Players/" + username + "/details.json";
+        String path = common.GamePaths.state("Players/") + username + "/details.json";
         File file = new File(path);
 
         if (!file.exists()) {
@@ -93,7 +94,7 @@ public class UserController {
     }
 
     public static boolean usernameExists(String username) {
-        return Files.exists(Paths.get("src/test/resources/Players/" + username));
+        return Files.exists(Paths.get(common.GamePaths.state("Players/") + username));
     }
 
     public static String createUsername(String username) {
@@ -106,7 +107,7 @@ public class UserController {
     }
 
     public static void makeUser(String username, String password, String email, String nickname) {
-        String path = "src/test/resources/Players/" + username;
+        String path = common.GamePaths.state("Players/") + username;
         File directory = new File(path);
 
         if (!directory.exists())
@@ -142,7 +143,7 @@ public class UserController {
             System.out.println("UserController : makeUser");
         }
 
-        path = "src/test/resources/Players/" + username + "/decks";
+        path = common.GamePaths.state("Players/") + username + "/decks";
         try {
             Files.createDirectories(Paths.get(path));
         } catch (Exception e) {
@@ -151,7 +152,7 @@ public class UserController {
     }
 
     public static void removeUser(String username) {
-        Path directory = Paths.get("src/test/resources/Players/" + username);
+        Path directory = Paths.get(common.GamePaths.state("Players/") + username);
         try {
             Files.walk(directory).sorted(Comparator.reverseOrder()).forEach(path -> {
                 try {
@@ -166,8 +167,8 @@ public class UserController {
     }
 
     public static void setUsername(String oldName, String newName) {
-        Path oldPath = Paths.get("src/test/resources/Players/" + oldName);
-        Path newPath = Paths.get("src/test/resources/Players/" + newName);
+        Path oldPath = Paths.get(common.GamePaths.state("Players/") + oldName);
+        Path newPath = Paths.get(common.GamePaths.state("Players/") + newName);
         try {
             Files.move(oldPath, newPath);
         } catch (Exception e) {
@@ -185,7 +186,7 @@ public class UserController {
     }
 
     public static String getRandomLeader(String faction) {
-        File file = new File("src/test/resources/Cards/Leaders.json");
+        File file = new File(common.GamePaths.asset("Cards/Leaders.json"));
 
         JsonObject object;
         try (FileReader reader = new FileReader(file)) {
@@ -212,12 +213,16 @@ public class UserController {
 
     // For 6 code verification in login
     public static String sendEmail(String username) {
-        String code = String.format("%06d", new Random().nextInt(1000000));
+        String code = String.format("%06d", new SecureRandom().nextInt(1000000));
         String email = getUserField(username, "email");
 
         String host = "smtp.gmail.com";
-        String from = "gwent.witcher36@gmail.com";
-        String pass = "gpzl nmyr cmpy frfm";
+        String from = System.getenv("GWENT_SMTP_FROM");
+        String pass = System.getenv("GWENT_SMTP_PASSWORD");
+        if (from == null || from.isBlank() || pass == null || pass.isBlank()) {
+            System.out.println("Email is disabled: configure GWENT_SMTP_FROM and GWENT_SMTP_PASSWORD.");
+            return null;
+        }
 
         Properties properties = new Properties();
         properties.put("mail.smtp.host", host);
@@ -250,14 +255,18 @@ public class UserController {
     // For link verification in signup
     public static String sendVerification(String username) {
         byte[] buffer = new byte[20];
-        new Random().nextBytes(buffer);
+        new SecureRandom().nextBytes(buffer);
         String token = Base64.getUrlEncoder().withoutPadding().encodeToString(buffer);
         setField(username, "token", token);
 
         String email = getUserField(username, "email");
         String host = "smtp.gmail.com";
-        String from = "gwent.witcher36@gmail.com";
-        String pass = "gpzl nmyr cmpy frfm";
+        String from = System.getenv("GWENT_SMTP_FROM");
+        String pass = System.getenv("GWENT_SMTP_PASSWORD");
+        if (from == null || from.isBlank() || pass == null || pass.isBlank()) {
+            System.out.println("Email is disabled: configure GWENT_SMTP_FROM and GWENT_SMTP_PASSWORD.");
+            return null;
+        }
 
         Properties properties = new Properties();
         properties.put("mail.smtp.host", host);
@@ -291,7 +300,7 @@ public class UserController {
     }
 
     public static boolean verifyToken(String token) {
-        File userDir = new File("src/test/resources/Players");
+        File userDir = new File(common.GamePaths.state("Players"));
         File[] userDirectories = userDir.listFiles(File::isDirectory);
 
         if (userDirectories != null)
@@ -315,7 +324,7 @@ public class UserController {
     }
 
     public static void setStayLogin(String username, boolean stay) {
-        String path = "src/test/resources/stay.json";
+        String path = common.GamePaths.state("stay.json");
         File file = new File(path);
 
         if (!file.exists()) {
@@ -340,7 +349,7 @@ public class UserController {
     }
 
     public static String getStayUser() {
-        String path = "src/test/resources/stay.json";
+        String path = common.GamePaths.state("stay.json");
         File file = new File(path);
 
         if (!file.exists()) {
@@ -366,7 +375,7 @@ public class UserController {
     public static String getRank(String username) {
         Map<String, Integer> scores = new HashMap<>();
 
-        File folder = new File("src/test/resources/Players");
+        File folder = new File(common.GamePaths.state("Players"));
         File[] userFolders = folder.listFiles(File::isDirectory);
 
         if (userFolders != null) {
@@ -393,7 +402,7 @@ public class UserController {
     public static Map<String, Integer> getScore() {
         Map<String, Integer> scores = new HashMap<>();
 
-        File folder = new File("src/test/resources/Players");
+        File folder = new File(common.GamePaths.state("Players"));
         File[] userFolders = folder.listFiles(File::isDirectory);
 
         if (userFolders != null) {
@@ -408,7 +417,7 @@ public class UserController {
 
     public static boolean userAvailableForGame(String username, String opponent) {
         return (getArrayFields(username, "friends").contains(opponent)) &&
-                !Files.exists(Paths.get("src/test/resources/Players/"
+                !Files.exists(Paths.get(common.GamePaths.state("Players/")
                         + opponent + "/startGame.txt")) && Connection.getConnectionByUserName(opponent) != null;
     }
 
@@ -424,7 +433,7 @@ public class UserController {
     public static void setInitialDeck(String username) {
         Player player = Player.getPlayerByName(username);
         assert player != null;
-        File file = new File("src/test/resources/Players/" + username + "/lastDeck.json");
+        File file = new File(common.GamePaths.state("Players/") + username + "/lastDeck.json");
         if (!file.exists()) {
             player.setDeck(new ArrayList<>());
             System.out.println("lastDeck.json not found");
@@ -448,7 +457,7 @@ public class UserController {
 
     public static ArrayList<String> getCardFields(String cardName) {
         ArrayList<String> fields = new ArrayList<>();
-        String path = "src/test/resources/Cards/details.json";
+        String path = common.GamePaths.asset("Cards/details.json");
         File jsonFile = new File(path);
         ObjectMapper mapper = new ObjectMapper();
         try {
@@ -624,7 +633,7 @@ public class UserController {
     }
 
     private static boolean numberIsInvalid(String cardName, int number) {
-        String path = "src/test/resources/Cards/details.json";
+        String path = common.GamePaths.asset("Cards/details.json");
         ObjectMapper mapper = new ObjectMapper();
         try {
             JsonNode rootNode = mapper.readTree(new File(path));
@@ -693,7 +702,7 @@ public class UserController {
 
     public static ArrayList<String> getFactionCards(String faction) {
         ArrayList<String> cards = new ArrayList<>();
-        String path = "src/test/resources/Cards/details.json";
+        String path = common.GamePaths.asset("Cards/details.json");
         File jsonFile = new File(path);
         ObjectMapper mapper = new ObjectMapper();
 
@@ -713,7 +722,7 @@ public class UserController {
 
     public static ArrayList<String> getArrayFields(String username, String field) {
         ArrayList<String> fields = new ArrayList<>();
-        File file = new File("src/test/resources/Players/" + username + "/details.json");
+        File file = new File(common.GamePaths.state("Players/") + username + "/details.json");
 
         try (FileReader reader = new FileReader(file)) {
             JsonObject object = JsonParser.parseReader(reader).getAsJsonObject();
@@ -728,7 +737,7 @@ public class UserController {
     }
 
     public static void addToField(String username, String field, String value) {
-        String path = "src/test/resources/Players/" + username + "/details.json";
+        String path = common.GamePaths.state("Players/") + username + "/details.json";
         File file = new File(path);
 
         if (!file.exists()) {
@@ -762,7 +771,7 @@ public class UserController {
     }
 
     public static void removeFromField(String username, String field, String value) {
-        String path = "src/test/resources/Players/" + username + "/details.json";
+        String path = common.GamePaths.state("Players/") + username + "/details.json";
         File file = new File(path);
 
         if (!file.exists()) {
@@ -802,7 +811,7 @@ public class UserController {
 
     public static ArrayList<String> getOnlineUsers() {
         ArrayList<String> online = new ArrayList<>();
-        File userDir = new File("src/test/resources/Players");
+        File userDir = new File(common.GamePaths.state("Players"));
         File[] userDirectories = userDir.listFiles(File::isDirectory);
 
         if (userDirectories != null)
@@ -813,11 +822,11 @@ public class UserController {
     }
 
     public static boolean hasGameRequest(String username) {
-        return Files.exists(Paths.get("src/test/resources/Players/" + username + "/gameRequests.json"));
+        return Files.exists(Paths.get(common.GamePaths.state("Players/") + username + "/gameRequests.json"));
     }
 
     public static void addGameRequest(String username, String opponent, String situation) {
-        String path = "src/test/resources/Players/" + username + "/gameRequests.json";
+        String path = common.GamePaths.state("Players/") + username + "/gameRequests.json";
         File file = new File(path);
         JsonArray allRequests = new JsonArray();
 
@@ -851,7 +860,7 @@ public class UserController {
 
     public static Map<String, List<String>> getGameRequests(String username) {
         Map<String, List<String>> requests = new HashMap<>();
-        String path = "src/test/resources/Players/" + username + "/gameRequests.json";
+        String path = common.GamePaths.state("Players/") + username + "/gameRequests.json";
         File file = new File(path);
 
         if (!file.exists()) {
@@ -877,7 +886,7 @@ public class UserController {
     }
 
     public static void addRandom(String username) {
-        String path = "src/test/resources/random.json";
+        String path = common.GamePaths.state("random.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;
@@ -910,7 +919,7 @@ public class UserController {
     }
 
     public static void removeRandom(String username) {
-        String path = "src/test/resources/random.json";
+        String path = common.GamePaths.state("random.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;
@@ -951,7 +960,7 @@ public class UserController {
 
     public static ArrayList<String> getRandoms() {
         ArrayList<String> randoms = new ArrayList<>();
-        String path = "src/test/resources/random.json";
+        String path = common.GamePaths.state("random.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;
@@ -984,12 +993,12 @@ public class UserController {
     }
 
     public static boolean hasGameHistory(String username) {
-        return Files.exists(Paths.get("src/test/resources/Players/" + username + "/games.json"));
+        return Files.exists(Paths.get(common.GamePaths.state("Players/") + username + "/games.json"));
     }
 
     public static ArrayList<String> getGames(String username) {
         ArrayList<String> games = new ArrayList<>();
-        String path = "src/test/resources/Players/" + username + "/games.json";
+        String path = common.GamePaths.state("Players/") + username + "/games.json";
         File file = new File(path);
 
         try (FileReader reader = new FileReader(file)) {
@@ -1009,7 +1018,7 @@ public class UserController {
     public static ArrayList<String> getHistoryDetails(String username, String game) {
         ArrayList<String> details = new ArrayList<>();
         details.add(game.substring(game.indexOf("/") - 3));
-        File file = new File("src/test/resources/Players/" + username + "/games.json");
+        File file = new File(common.GamePaths.state("Players/") + username + "/games.json");
 
         try (FileReader reader = new FileReader(file)) {
             Gson gson = new Gson();
@@ -1041,7 +1050,7 @@ public class UserController {
     public static void saveGameHistory(String username, String enemy, String winner, String me1,
                                        String enemy1, String me2, String enemy2, String me3,
                                        String enemy3, String meT, String enemyT) {
-        String path = "src/test/resources/Players/" + username + "/games.json";
+        String path = common.GamePaths.state("Players/") + username + "/games.json";
         File file = new File(path);
         JsonArray allGames = new JsonArray();
 
@@ -1107,7 +1116,7 @@ public class UserController {
     }
 
     public static String getLastGameID(String username) {
-        File directory = new File("src/test/resources/Games");
+        File directory = new File(common.GamePaths.state("Games"));
         File[] files = directory.listFiles();
 
         if (files == null) {
@@ -1159,7 +1168,7 @@ public class UserController {
     }
 
     public static synchronized void removeChampions() {
-        String path = "src/test/resources/champions.json";
+        String path = common.GamePaths.state("champions.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;
@@ -1189,7 +1198,7 @@ public class UserController {
     }
 
     public static void addChampion(String username) {
-        String path = "src/test/resources/champions.json";
+        String path = common.GamePaths.state("champions.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;
@@ -1224,7 +1233,7 @@ public class UserController {
 
     public static ArrayList<String> getChampions() {
         ArrayList<String> champions = new ArrayList<>();
-        String path = "src/test/resources/champions.json";
+        String path = common.GamePaths.state("champions.json");
         File file = new File(path);
         Gson gson = new GsonBuilder().create();
         JsonObject jsonObject;

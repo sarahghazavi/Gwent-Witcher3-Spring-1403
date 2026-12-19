@@ -26,7 +26,7 @@ public class GameServer {
     }
 
     static {
-        File directory = new File("src/main/resources/Games");
+        File directory = new File(common.GamePaths.state("Games"));
         File[] files = directory.listFiles();
         if (files == null) gameID = 0;
         else gameID = files.length;
@@ -37,8 +37,8 @@ public class GameServer {
             GameController.fillHand(player);
             GameController.fillHand(player.getEnemy());
             try {
-                Files.createFile(Paths.get("src/main/resources/Players/" + player.getEnemy().getUsername() + "/startGame.txt"));
-                Files.createFile(Paths.get("src/main/resources/Players/" + player.getUsername() + "/startGame.txt"));
+                Files.createFile(Paths.get(common.GamePaths.state("Players/") + player.getEnemy().getUsername() + "/startGame.txt"));
+                Files.createFile(Paths.get(common.GamePaths.state("Players/") + player.getUsername() + "/startGame.txt"));
             } catch (Exception e) {
                 System.out.println("GameServer : startGame");
             }
@@ -56,7 +56,7 @@ public class GameServer {
         newGame.launchGame();
         runningGames.put(newGame, new StringBuilder(player1.getUsername() +
                 " vs " + player2.getUsername() + " - " + (isPublic ? "public" : "private") + "\n"));
-        String address = "src/main/resources/Games/" + newGame.getId() + ".txt";
+        String address = common.GamePaths.state("Games/") + newGame.getId() + ".txt";
         try {
             Files.createFile(Paths.get(address));
             FileWriter writer = new FileWriter(address);
@@ -67,7 +67,7 @@ public class GameServer {
             System.out.println("GameServer : start game");
         }
         try {
-            Files.createFile(Paths.get("src/main/resources/Players/" + newGame.getCurrentPlayer().getUsername() + "/turn.txt"));
+            Files.createFile(Paths.get(common.GamePaths.state("Players/") + newGame.getCurrentPlayer().getUsername() + "/turn.txt"));
         } catch (Exception e) {
             System.out.println("creating turn.txt in ");
         }
@@ -81,13 +81,13 @@ public class GameServer {
     }
 
     public static void switchThread(String username) {
-        if (Files.exists(Paths.get("src/main/resources/Players/", Player.getPlayerByName(username).getEnemy().getUsername(), "turn.txt")))
+        if (Files.exists(Paths.get(common.GamePaths.state("Players/"), Player.getPlayerByName(username).getEnemy().getUsername(), "turn.txt")))
             return;
         Game game = Objects.requireNonNull(Player.getPlayerByName(username)).getGame();
         try {
-            Files.delete(Paths.get("src/main/resources/Players/" + game.getCurrentPlayer().getUsername() + "/turn.txt"));
+            Files.delete(Paths.get(common.GamePaths.state("Players/") + game.getCurrentPlayer().getUsername() + "/turn.txt"));
             game.setCurrentPlayer(game.getCurrentPlayer().getEnemy());
-            Files.createFile(Paths.get("src/main/resources/Players/" + game.getCurrentPlayer().getUsername() + "/turn.txt"));
+            Files.createFile(Paths.get(common.GamePaths.state("Players/") + game.getCurrentPlayer().getUsername() + "/turn.txt"));
         } catch (Exception e) {
             System.out.println("GameServer : switch thread");
             e.printStackTrace();
@@ -98,7 +98,7 @@ public class GameServer {
         Game game = Objects.requireNonNull(Player.getPlayerByName(username)).getGame();
         runningGames.get(game).append(move).append("\n");
         try {
-            FileWriter writer = new FileWriter("src/main/resources/Games/" + game.getId() + ".txt", true);
+            FileWriter writer = new FileWriter(common.GamePaths.state("Games/") + game.getId() + ".txt", true);
             writer.write(move + "\n");
             writer.close();
         } catch (Exception e) {
@@ -135,7 +135,7 @@ public class GameServer {
         synchronized (GameServer.class) {
             Game game = Objects.requireNonNull(Player.getPlayerByName(username)).getGame();
             try (BufferedReader reader = new BufferedReader(new FileReader(
-                    "src/main/resources/Games/" + game.getId() + ".txt"))) {
+                    common.GamePaths.state("Games/") + game.getId() + ".txt"))) {
                 String line, startingLog = "";
                 while ((line = reader.readLine()) != null)
                     startingLog += line + "\n";

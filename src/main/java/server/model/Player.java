@@ -200,7 +200,7 @@ public class Player {
     }
 
     public int getRoundScore(int roundNumber) {
-        return scores[roundNumber];
+        return scores[roundNumber - 1];
     }
 
     public void setRoundScore(int roundNumber, int score) {

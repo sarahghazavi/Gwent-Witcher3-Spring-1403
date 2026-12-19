@@ -112,9 +112,9 @@ public class GameView extends Application {
         if (player.getEnemy().leaderHasPlayed())
             getPicture(17).setVisible(false);
 
-        turn = new File("src/main/resources/Players/" + client.getUsername() + "/turn.txt");
-        reaction = new File("src/main/resources/Players/" + client.getUsername() + "/reaction.txt");
-        cardEmoji = new File("src/main/resources/Players/" + client.getUsername() + "/cardEmoji.txt");
+        turn = new File(common.GamePaths.state("Players/") + client.getUsername() + "/turn.txt");
+        reaction = new File(common.GamePaths.state("Players/") + client.getUsername() + "/reaction.txt");
+        cardEmoji = new File(common.GamePaths.state("Players/") + client.getUsername() + "/cardEmoji.txt");
 
         finishTimeLine = getFinishTimeLine();
         Timeline timelineCounter = getTimeline();
@@ -714,10 +714,10 @@ public class GameView extends Application {
                     savedReaction = reaction;
                 try {
                     System.out.println(savedReaction);
-                    Files.createFile(Paths.get("src/main/resources/Players/" +
+                    Files.createFile(Paths.get(common.GamePaths.state("Players/") +
                             player.getEnemy().getUsername() + "/reaction.txt"));
                     BufferedWriter writer = Files.newBufferedWriter(Paths.get(
-                            "src/main/resources/Players/" + player.getEnemy().getUsername() + "/reaction.txt"));
+                            common.GamePaths.state("Players/") + player.getEnemy().getUsername() + "/reaction.txt"));
                     writer.write(savedReaction);
                     writer.close();
                 } catch (Exception e) {
@@ -1362,9 +1362,9 @@ public class GameView extends Application {
                 me3.getText(), enemy3.getText(),
                 meT.getText(), enemyT.getText());
         client.getObjectAnswer();
-        Files.deleteIfExists(Paths.get("src/main/resources/Players/" +
+        Files.deleteIfExists(Paths.get(common.GamePaths.state("Players/") +
                 player.getUsername() + "/startGame.txt"));
-        Files.deleteIfExists(Paths.get("src/main/resources/Players/" +
+        Files.deleteIfExists(Paths.get(common.GamePaths.state("Players/") +
                 player.getUsername() + "/turn.txt"));
         client.setChat(new Chat());
         client.sendRequest("server.GameServer", "finishGame", player.getUsername());

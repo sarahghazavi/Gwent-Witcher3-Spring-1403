@@ -85,7 +85,7 @@ public class UserController {
 
     public static ArrayList<String> getFactionCards(String faction) {
         ArrayList<String> cards = new ArrayList<>();
-        String path = "src/main/resources/Cards/details.json";
+        String path = common.GamePaths.asset("Cards/details.json");
         File jsonFile = new File(path);
         ObjectMapper mapper = new ObjectMapper();
 
@@ -112,7 +112,7 @@ public class UserController {
 
     public static ArrayList<String> getCardFields(String cardName, int quantity) {
         ArrayList<String> fields = new ArrayList<>();
-        String path = "src/main/resources/Cards/details.json";
+        String path = common.GamePaths.asset("Cards/details.json");
         File jsonFile = new File(path);
         ObjectMapper mapper = new ObjectMapper();
 
@@ -142,7 +142,7 @@ public class UserController {
 
     public static ArrayList<String> getFactionLeaders(String faction) {
         ArrayList<String> leaders = new ArrayList<>();
-        File file = new File("src/main/resources/Cards/Leaders.json");
+        File file = new File(common.GamePaths.asset("Cards/Leaders.json"));
 
         JsonObject object;
 

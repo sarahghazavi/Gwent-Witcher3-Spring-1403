@@ -451,7 +451,7 @@ public class DeckView extends Application {
             boolean choose = ((Button) (mouseEvent.getSource())).getText().equals("Save Deck");
             String path;
             if (choose)
-                path = "src/main/resources/Players/" + client.getUsername() + "/decks";
+                path = common.GamePaths.state("Players/") + client.getUsername() + "/decks";
             else {
                 path = getDirectory();
                 if (path == null)
@@ -490,7 +490,7 @@ public class DeckView extends Application {
         Optional<String> result = dialog.showAndWait();
         if (result.isPresent()) {
             String deckName = result.get();
-            String path = "src/main/resources/Players/" + client.getUsername()
+            String path = common.GamePaths.state("Players/") + client.getUsername()
                     + "/decks/" + deckName + ".json";
 
             if (UserController.deckNotExists(path)) {
@@ -500,7 +500,7 @@ public class DeckView extends Application {
                 return;
             }
             client.sendRequest("server.controller.UserController",
-                    "successfulLoading", "src/main/resources/Players/"
+                    "successfulLoading", common.GamePaths.state("Players/")
                             + client.getUsername() + "/decks/" + deckName + ".json",
                     client.getUsername());
 

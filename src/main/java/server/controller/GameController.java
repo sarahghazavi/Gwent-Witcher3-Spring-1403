@@ -427,7 +427,7 @@ public class GameController {
                     (player.getLife() + player.getEnemy().getLife() == 0) ? " tie" : ""));
             System.out.println("game over");
             try {
-                Files.createFile(Paths.get("src/main/resources/Players/" +
+                Files.createFile(Paths.get(common.GamePaths.state("Players/") +
                         player.getEnemy().getUsername() + "/turn.txt"));
                 System.out.println("i released " + player.getEnemy().getUsername());
             } catch (Exception e) {

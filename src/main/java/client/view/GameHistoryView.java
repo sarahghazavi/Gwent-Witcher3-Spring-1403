@@ -180,7 +180,7 @@ public class GameHistoryView extends Application {
                 "getHistoryDetails", client.getUsername(), previousChoice);
         ArrayList<String> details = client.getArrayListAnswer();
 
-        String videoPath = "src/main/resources/Players/" + client.getUsername()
+        String videoPath = common.GamePaths.state("Players/") + client.getUsername()
                 + "/Videos/" + details.get(12) + ".mp4";
 
 //        Pane root = new Pane();

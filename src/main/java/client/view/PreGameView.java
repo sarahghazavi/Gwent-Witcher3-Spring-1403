@@ -125,7 +125,7 @@ public class PreGameView extends Application {
         client.setNeutral(false);
 
         try {
-            Files.deleteIfExists(Paths.get("src/main/resources/Players/",
+            Files.deleteIfExists(Paths.get(common.GamePaths.state("Players/"),
                     client.getUsername(), "/lastDeck.json"));
         } catch (Exception e) {
             System.out.println("Delete failed");
@@ -257,7 +257,7 @@ public class PreGameView extends Application {
         pane.getChildren().add(waitLabel);
         waitLabel.setVisible(true);
         client.sendRequest("server.controller.UserController",
-                "saveDeck", "src/main/resources/Players/" + client.getUsername(),
+                "saveDeck", common.GamePaths.state("Players/") + client.getUsername(),
                 "lastDeck", client.getUsername());
         client.getObjectAnswer();
         client.sendRequest("server.controller.UserController",
@@ -276,7 +276,7 @@ public class PreGameView extends Application {
             }
 
         } else {
-            File startGame = new File("src/main/resources/Players/" +
+            File startGame = new File(common.GamePaths.state("Players/") +
                     client.getUsername() + "/startGame.txt");
             while (!startGame.exists()) ;
             Client.setPlayer(setPlayer(client.getUsername()));

@@ -26,7 +26,7 @@ public class ScreenRecord {
                     int frameNumber = 0;
 
                     try {
-                        File videoDirectory = new File("src/main/resources/Players/" +
+                        File videoDirectory = new File(common.GamePaths.state("Players/") +
                                 Client.getRunningClient().getUsername() + "/Videos");
                         if (!videoDirectory.exists() && !videoDirectory.mkdir())
                             return;
@@ -61,12 +61,12 @@ public class ScreenRecord {
         }
 
         int gameID;
-        File directory = new File("src/main/resources/Games");
+        File directory = new File(common.GamePaths.state("Games"));
         File[] files = directory.listFiles();
         if (files != null) {
             gameID = files.length - 1;
-            FramesToVideo.convertFramesToVideo("src/main/resources/Players/" +
-                    Client.getRunningClient().getUsername() + "/Videos", "src/main/resources/Players/" +
+            FramesToVideo.convertFramesToVideo(common.GamePaths.state("Players/") +
+                    Client.getRunningClient().getUsername() + "/Videos", common.GamePaths.state("Players/") +
                     Client.getRunningClient().getUsername() +
                     "/Videos/" + gameID + ".mp4", FRAME_RATE);
         }

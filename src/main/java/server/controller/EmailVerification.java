@@ -41,7 +41,7 @@ public class EmailVerification {
             String username = registerQueue.get(token);
             boolean verified = username != null && UserController.verifyToken(token);
 
-            String imagePath = String.valueOf(Paths.get("src/main/resources/Images/icon.png"));
+            String imagePath = String.valueOf(Paths.get(common.GamePaths.asset("Images/icon.png")));
             System.out.println(imagePath);
             response = "<html>\n" +
                     "   <head>\n" +
